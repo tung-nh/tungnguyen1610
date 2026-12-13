@@ -1,44 +1,42 @@
 ## Hi there 👋 Welcome to my GitHub!
 
-I'm Tung Nguyen — a passionate electronics and embedded systems enthusiast with a strong interest in developing reliable, efficient, and scalable embedded solutions.
+I'm Tung Nguyen, a student in the Electrical Engineering PhD Track at **Institut Polytechnique de Paris**. I work on **embedded systems** and **real-time robotics**, with a research interest in **efficient AI on embedded devices**.
 
-### 🚗 What I do
-- I am enthusiastic in hardware design and embedded systems. 
-- I work in the **automotive industry**, with hands-on experience in **AUTOSAR**, **CAN** protocol, and various other **automotive communication protocols**.
-- I regularly write blogs on [my technical blog](https://tungnguyen1610.github.io/Tung_Blog/author/tung-nguyen.html)
+### 🤖 What I do
+
+- I write **C/C++** for microcontrollers and real-time robot control on **Linux**.
+- I work with **EtherCAT** and **ROS 2** for humanoid robotics.
+
 ### 🌱 What I'm learning
-- Continuously exploring the latest in **bare-metal programming**, **RTOS**, and **embedded Linux**.
-- Deepening my knowledge of **digital IC design** and **software architecture for embedded systems**.
+
+- Efficient neural network inference on resource-constrained hardware.
+- Edge AI: FPGA, GPU, TinyML.
 
 ### 👯 I'm looking to collaborate on
-- Projects involving **IC design**, **microcontroller programming**, **low-level drivers**, or **automotive applications**.
+
+- **Embedded AI**, **real-time control**, and **Linux device drivers**.
 
 ### 💬 Ask me about
-- Digital Design and Computer Architecture
-- AUTOSAR (Classic & Adaptive)
-- CAN, LIN, FlexRay, and other communication stacks
-- MCU programming (ARM Dual Cortex, STM32, BeagleBoard, etc.)
-- Embedded Linux
+
+- **Embedded systems** — PREEMPT_RT, Zephyr, FreeRTOS, STM32, AURIX.
+- **Robotics** — EtherCAT, ROS 2, motor control. 
+- **Automotive software** — AUTOSAR SecOC, UDS, CAN, LIN, FlexRay, etc.
+- **Clock synchronization** — IEEE 1588 PTP, GPS-disciplined oscillator (GPSDO)
 
 ### 📫 How to reach me
+
 - 📧 Email: nguyenhoangtung1610@gmail.com
 - 💼 [LinkedIn](https://www.linkedin.com/in/tungbud/)
 
-### ⚡ Hobbies
-I enjoy playing all kinds of sports — from team games to individual challenges, staying active is something I truly love.
-
----
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Tech Stacks👨🏻‍💻</h2></summary>
-  </ul>
+<div align="center">
+  <h2>Tech Stacks👨🏻‍💻</h2>
 </div>
 
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,py,linux,vscode,cs,github,powershell,html,css&perline=10" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,linux,ros,pytorch,git&perline=10" alt="C, C++, Python, Linux, ROS, PyTorch, Git" />
   </a>
 </p>
+
 Thanks for visiting! Feel free to explore my repositories and reach out if you want to connect or collaborate 🤝
